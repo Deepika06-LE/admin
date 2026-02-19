@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Green Admin Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>Admin Dashboard</header>
+
+<div class="dashboard-container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a onclick="selectSearch('Dashboard')">Dashboard</a>
+    <a onclick="selectSearch('Users')">Users</a>
+    <a onclick="selectSearch('Orders')">Orders</a>
+    <a onclick="selectSearch('Products')">Products</a>
+    <a onclick="selectSearch('Analytics')">Analytics</a>
+    <a onclick="selectSearch('Settings')">Settings</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+
+    <!-- SEARCH AREA -->
+    <div class="search-area">
+      <input type="text" id="searchInput" placeholder="Search section or item">
+      <button onclick="performSearch()">Search</button>
+    </div>
+
+    <div id="searchResult"></div>
+
+    <!-- Dashboard Stats -->
+    <div class="card">
+      <h2>Overview</h2>
+      <div class="stats-grid">
+        <div class="stat-card"><span>1,230</span>Users</div>
+        <div class="stat-card"><span>545</span>Sales</div>
+        <div class="stat-card"><span>82%</span>Growth</div>
+        <div class="stat-card"><span>12</span>Reports</div>
+      </div>
+    </div>
+
+    <!-- Other Content -->
+    <div class="card">
+      <h2>Recent Activity</h2>
+      <p>No recent activity logged.</p>
+    </div>
+
+    <div class="card">
+      <h2>Analytics</h2>
+      <p>Graph placeholders here!</p>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
